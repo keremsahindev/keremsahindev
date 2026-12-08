@@ -1,53 +1,55 @@
-<div align="center">
+```
+ keremOS 1.0 ──────────────────────────────────  kerem@sinop
+ ══════════════════════════════════════════════════════════════
+```
 
-# Kerem Şahin
+### Kerem Şahin
 
 <sub>vibe coder · yerel-öncelikli · Sinop</sub>
 
-</div>
-
 Yapay zekâyı sadece para kazanmak için değil, **kendi hayatımı** kolaylaştırmak için kullanıyorum — ders programımı, okuma listemi, sesli mesajlarımı, TV'deki RSS akışımı. Kodun büyük kısmını niyet + sohbet + test döngüsüyle yazıyorum; mimariye, sınırlara ve kararlara ben sahip çıkıyorum.
 
-> Bu profil bir CV değil, çalışma masam.
+Bu profil bir CV değil, çalışma masam.
 
----
+```
+ önyükleme ───────────────────────────────────────────────────
+ [ OK ] kişisel veri katmanı ............ yerel, önce cihazda
+ [ OK ] bulut senkronizasyonu ........... opsiyonel modül
+ [ OK ] izin katmanı .................... her eylemden önce onay
+ [ OK ] yapay zekâ ...................... ikinci beyin, karar bende
+ [ OK ] güncelleme kanalı ............... merak
+```
 
-### Sistem durumu
+```
+ sistem durumu ───────────────────────────────────────────────
+ [+] şu an    Martı AI — tek çekirdek, iki platform
+ [>] sırada   Sinop'um — memleketim için bir uygulama
+ [~] mod      niyet → iskelet → test → geri al, tekrar
+```
 
-| | |
-|:--|:--|
-| 🟢 **Şu an** | Martı AI'nin çekirdeğini sağlamlaştırıyorum — tek çekirdek, iki platform |
-| 🟡 **Sırada** | **Sinop'um** — memleketim için bir uygulama |
-| 🔵 **Mod** | niyet → iskelet → test → geri al, tekrar |
-
----
-
-### Modüller
+### Çalışan süreçler
 
 Kendi ihtiyacım için yazdığım, sonra düzgün bir ürüne dönüşen parçalar:
 
-| Modül | Ne yapıyor | Yığın |
+| Süreç | Ne yapıyor | Yığın |
 |:--|:--|:--|
-| **Martı AI** | Yerel-öncelikli yapay zekâ çalışma alanı: ajan, hafıza, izin katmanı, çoklu sağlayıcı. Aynı çekirdek Windows ve Android'de. | Rust · SQLite · Tauri |
-| **SuperOS** | Liseliler için kişisel işletim sistemi: ders programı, sınav takvimi, yemekhane menüsü, odak takibi, karne. | HTML/JS · Electron · Android |
-| **Perfect QR** | Tamamen cihazda çalışan QR & barkod tarayıcı. Geçmiş buluta gitmez, 11 dil. | React Native · Expo |
-| **Perfect RSS** | Android ve Google TV için sade bir RSS okuyucu. | Kotlin |
-| **Sesim** | Konuşmadan konuşmak için: metni sese çeviren, yerel motorla çevrimdışı da çalışan TTS uygulaması. | Kotlin · Compose |
-| **Perfect Gemini** | Gemini'yi Firefox/Chrome'da daha havalı ve işlevsel yapan eklenti. | JavaScript |
+| **martiai** | Yerel-öncelikli yapay zekâ çalışma alanı: ajan, hafıza, izin katmanı, çoklu sağlayıcı. Aynı çekirdek Windows ve Android'de. | Rust · SQLite · Tauri |
+| **superos** | Liseliler için kişisel işletim sistemi: ders programı, sınav takvimi, yemekhane menüsü, odak takibi, karne. | HTML/JS · Electron · Android |
+| **perfect-qr** | Tamamen cihazda çalışan QR & barkod tarayıcı. Geçmiş buluta gitmez, 11 dil. | React Native · Expo |
+| **perfect-rss** | Android ve Google TV için sade bir RSS okuyucu. | Kotlin |
+| **sesim** | Konuşmadan konuşmak için: metni sese çeviren, yerel motorla çevrimdışı da çalışan TTS uygulaması. | Kotlin · Compose |
+| **perfect-gemini** | Gemini'yi Firefox/Chrome'da daha havalı ve işlevsel yapan eklenti. | JavaScript |
 
-<sub>Bu depoların hepsi şu an özel. Ekran görüntüsü veya demo isteyene açarım.</sub>
+<sub>Bu süreçlerin depoları şu an özel. Ekran görüntüsü veya demo isteyene açarım.</sub>
 
----
+```
+ /etc/prensipler ─────────────────────────────────────────────
+ $ yerel önce      veri cihazda durur, bulut bir seçenek
+ $ izin            bir ajan bir şey yapacaksa önce sorar
+ $ sadelik         gereksiz gradyan yok, gereksiz bağımlılık yok
+ $ ortaklık        tekrar eden işi AI yapar, kararı ben veririm
+```
 
-### Nasıl çalışırım
-
-- **Yerel önce.** Veri önce cihazda durur; bulut bir seçenek, bir zorunluluk değil.
-- **İzin her şeyden önce.** Bir ajanın bir şey yapması gerekiyorsa, önce sorar.
-- **Az ve sade.** Gereksiz gradyan yok, gereksiz dil yok, gereksiz bağımlılık yok.
-- **Yapay zekâ ikinci bir beyin.** Tekrar eden işi o yapar; kararı ben veririm.
-
----
-
-<div align="center">
-<sub>Kerem Şahin · Sinop · <code>keremsahindev</code></sub>
-</div>
+```
+ kişisel çalışma masası · sinop · 2026 ───────────────────────
+```
