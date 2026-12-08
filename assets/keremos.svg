@@ -31,37 +31,37 @@
   <circle cx="108" cy="55" r="5.5" fill="#22d3ee"/>
 
   <text x="136" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#93a0b4">keremOS 1.0</text>
-  <text x="1140" y="60" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#93a0b4">kerem@sinop</text>
+  <text x="1140" y="60" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#93a0b4">kerem@masaüstü</text>
 
-  <text x="64" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5f6b7e">DOSYA    DÜZEN    GÖRÜNÜM    SÜREÇLER    YARDIM</text>
+  <text x="64" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5f6b7e">DOSYA    DÜZEN    GÖRÜNÜM    PROJELER    YARDIM</text>
 
   <text x="64" y="186" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#f7f9fc">Kerem Şahin</text>
   <rect x="66" y="200" width="132" height="3" rx="2" fill="url(#accent)"/>
-  <text x="66" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#93a0b4">vibe coder · yerel-öncelikli · Sinop</text>
+  <text x="66" y="232" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#93a0b4">yapay zekâyla, kendi hayatım için</text>
   <text x="66" y="268" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#c3ccda">Yapay zekâ yalnızca para kazanmak için değil —</text>
-  <text x="66" y="292" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#c3ccda">kendi hayatımı kolaylaştırmak için.</text>
+  <text x="66" y="292" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#c3ccda">gündelik hayatı kolaylaştırmak için de.</text>
 
   <rect x="690" y="104" width="452" height="196" rx="12" fill="#0a0d14" stroke="#232a38"/>
-  <text x="710" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#5f6b7e">~/süreçler</text>
+  <text x="710" y="130" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#5f6b7e">çalıştıklarım</text>
   <path d="M690 144H1142" stroke="#1c2230"/>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
-    <text x="710" y="170" fill="#7dd3a0">[ OK ]</text>
-    <text x="775" y="170" fill="#c3ccda">yerel veri katmanı</text>
-    <text x="710" y="194" fill="#7dd3a0">[ OK ]</text>
-    <text x="775" y="194" fill="#c3ccda">izin katmanı</text>
-    <text x="710" y="218" fill="#f0b429">[  +  ]</text>
-    <text x="775" y="218" fill="#c3ccda">martiai</text>
-    <text x="710" y="242" fill="#f0b429">[  +  ]</text>
-    <text x="775" y="242" fill="#c3ccda">superos</text>
-    <text x="710" y="266" fill="#22d3ee">[  &gt; ]</text>
-    <text x="775" y="266" fill="#c3ccda">sinop'um</text>
-    <text x="710" y="290" fill="#5f6b7e">[     ]</text>
-    <text x="775" y="290" fill="#5f6b7e">sıradaki fikirler</text>
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="14">
+    <circle cx="714" cy="166" r="4" fill="#7dd3a0"/>
+    <text x="734" y="171" fill="#c3ccda">martiai</text>
+    <circle cx="714" cy="190" r="4" fill="#7dd3a0"/>
+    <text x="734" y="195" fill="#c3ccda">superos</text>
+    <circle cx="714" cy="214" r="4" fill="#7dd3a0"/>
+    <text x="734" y="219" fill="#c3ccda">perfect-qr</text>
+    <circle cx="714" cy="238" r="4" fill="#7dd3a0"/>
+    <text x="734" y="243" fill="#c3ccda">perfect-rss · sesim</text>
+    <circle cx="714" cy="262" r="4" fill="#f0b429"/>
+    <text x="734" y="267" fill="#c3ccda">sinop'um — sırada</text>
+    <circle cx="714" cy="286" r="4" fill="#4b5567"/>
+    <text x="734" y="291" fill="#6f7a8d">yeni fikirler</text>
   </g>
 
   <rect x="32" y="322" width="1136" height="46" rx="16" fill="url(#bar)"/>
   <rect x="32" y="322" width="1136" height="18" fill="url(#bar)"/>
   <path d="M32 322H1168" stroke="#232a38"/>
-  <text x="64" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#7d8798">kişisel çalışma masası · sinop · 2026</text>
-  <text x="1136" y="350" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#7dd3a0">hazır ▸</text>
+  <text x="64" y="350" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#7d8798">kişisel çalışma masası · 2026</text>
+  <text x="1136" y="350" text-anchor="end" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#7dd3a0">hazır ▸</text>
 </svg>
