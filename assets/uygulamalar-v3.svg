@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="580" viewBox="0 0 720 580" role="img" aria-label="Neler yaptım: uygulama ızgarası">
-  <title>Neler yaptım</title>
-  <defs>
-    <linearGradient id="ubg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0c0f16"/>
-      <stop offset="1" stop-color="#161d2a"/>
-    </linearGradient>
-  </defs>
-  <rect width="720" height="580" fill="url(#ubg)"/>
-  <text x="40" y="56" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" letter-spacing="1.8" fill="#6f7a8d">UYGULAMALAR</text>
-  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif">
-    <g><clipPath id="ic0"><rect x="40" y="92" width="44" height="44" rx="12"/></clipPath>
-      <image x="40" y="92" width="44" height="44" clip-path="url(#ic0)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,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"/>
-      <text x="116" y="108" font-size="17" font-weight="700" fill="#eef2f8">Martı AI</text>
-      <text x="116" y="130" font-size="13.5" fill="#98a4b6">Bilgisayarda ve telefonda</text>
-      <text x="116" y="150" font-size="13.5" fill="#98a4b6">çalışan yapay zekâ yardımcısı.</text></g>
-    <g><clipPath id="ic1"><rect x="380" y="92" width="44" height="44" rx="12"/></clipPath>
-      <g clip-path="url(#ic1)"><svg x="380" y="92" width="44" height="44" viewBox="0 0 128 128"><defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="580" viewBox="0 0 720 580" role="img" aria-label="Neler yaptım">
+<title>Neler yaptım</title>
+<defs><linearGradient id="ubg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0f16"/><stop offset="1" stop-color="#161d2a"/></linearGradient></defs>
+<rect width="720" height="580" fill="url(#ubg)"/>
+<text x="40" y="56" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" letter-spacing="1.8" fill="#6f7a8d">UYGULAMALAR</text>
+<g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif">
+<g><clipPath id="ic0"><rect x="40" y="92" width="44" height="44" rx="12"/></clipPath>
+<image x="40" y="92" width="44" height="44" clip-path="url(#ic0)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAB+ElEQVR42u2Yv2/aQBTHv66iZvSEmRBSbmCGAZGpZPH9CSEDkz2nM2M63ZKu4W/w6AWJBTY3TPViiamRkCy5LLaYEsl6XWorTg0lYKWN9L7SG2zfj/d573TvfFqapoR3rA9452IABmAABmAABmAABmAABmCAg3WyT6MoigAAcRwjSRLEcZx/azabaLValTiTzQMAT4+P+Hh6mj/X6/XyTmma0kubz+YkpSQhBBmGQZqm7bTeeY8cx6GysXaZ53k0Go2od977Yx7DMEgIQVdXAxqP7ygIgtIxtG2/lMvlEq7rwve/48fDA9Y/19hsNliv11sjOBhc4vb26/Zo/dZ0OsXNlxvcf7vP35mmiU6ng3a7jUajAV3X98vsayIWhiFNJhNSSpGUsjQbhmFszUYQBIV+UsqDMvfccEznlw49N9u2KQzDvK3jOPkykVKS53lHOV4JQGa2bZdCCCFoPL4jpVQBrIo5KwVI07Tg5C4TQlC//4mUUv8XQLarCCH2BrFt++ildPLWhWcwuMT19Wd0u11EUVSoKYdIO/ZmbrFYwHVdzOazwraYqVar4Uyc4aJ/geFwWFnRe1Ul3qXVagWlFADAsixYlgVd15EkSV6p/1YX/mkGsiOA7/swTfPNz0IaX+4yAAMwAAMwAAMwAAMwAAMwAAMwwGH6BU0+AEPTTsn8AAAAAElFTkSuQmCC"/>
+<text x="112" y="108" font-size="17" font-weight="700" fill="#eef2f8">Martı AI</text>
+<text x="112" y="130" font-size="13.5" fill="#98a4b6">Bilgisayarda ve telefonda</text>
+<text x="112" y="150" font-size="13.5" fill="#98a4b6">çalışan yapay zekâ yardımcısı.</text></g>
+<g><clipPath id="ic1"><rect x="380" y="92" width="44" height="44" rx="12"/></clipPath>
+<g clip-path="url(#ic1)"><svg x="380" y="92" width="44" height="44" viewBox="0 0 128 128"><defs>
     <radialGradient id="bgGlow" cx="50%" cy="50%" r="60%">
       <stop offset="0%" stop-color="#1E1B4B" />
       <stop offset="60%" stop-color="#0F172A" />
@@ -38,10 +33,8 @@
   </defs>
   <rect width="128" height="128" rx="28" fill="url(#bgGlow)" stroke="rgba(99, 102, 241, 0.5)" stroke-width="2.5" />
   <g>
-    <path d="M 40 46 C 20 46, 18 82, 40 82 C 54 82, 64 64, 64 64 C 64 64, 54 46, 40 46 Z" 
-          fill="none" stroke="url(#chromeGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
-    <path d="M 88 46 C 108 46, 110 82, 88 82 C 74 82, 64 64, 64 64 C 64 64, 74 46, 88 46 Z" 
-          fill="none" stroke="url(#chromeGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+    <path d="M 40 46 C 20 46, 18 82, 40 82 C 54 82, 64 64, 64 64 C 64 64, 54 46, 40 46 Z" fill="none" stroke="url(#chromeGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+    <path d="M 88 46 C 108 46, 110 82, 88 82 C 74 82, 64 64, 64 64 C 64 64, 74 46, 88 46 Z" fill="none" stroke="url(#chromeGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   </g>
   <g>
     <polygon points="64,18 84,48 64,64 44,48" fill="url(#prismGrad)" stroke="#38BDF8" stroke-width="1.5" />
@@ -57,11 +50,29 @@
     <line x1="64" y1="50" x2="64" y2="78" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.9" />
     <line x1="50" y1="64" x2="78" y2="64" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.9" />
   </g></svg></g>
-      <text x="456" y="108" font-size="17" font-weight="700" fill="#eef2f8">SuperOS</text>
-      <text x="456" y="130" font-size="13.5" fill="#98a4b6">Ders programı, sınavlar,</text>
-      <text x="456" y="150" font-size="13.5" fill="#98a4b6">yemekhane, karne — tek ekranda.</text></g>
-    <g><clipPath id="ic2"><rect x="40" y="222" width="44" height="44" rx="12"/></clipPath>
-      <image x="40" y="222" width="44" height="44" clip-path="url(#ic2)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAD5UlEQVR42tVaQU8bRxT+3nhLXbRZraMIBRdX9q1RIwWOcKm5kV5CeijiFCOVc+zwAxr/gCTmjJqYY6KqzS25IS7mCJEq5WhLluweqrLdWuDSZV4PCMvA7nrsHRP7O87uzL7ve+/Ne7uzBAVUme14C7NMeMDgLDHSINjQCYYDwgFAB5DYTVr0VmUa9TT8CI9Zcl67wb1RI6IyBLanv6Ba3wT+OOLH8pSffgLDrxCRkMUZ0ygrE2i0+AXAeYwUqJQ0qdCTQLPFrxicwwiCweUvzdha95i4rPyoGn+mNuXOosPHA80W5xj8CmMBLiTNWKlDoHnMaT7lHQDp8SAA59//KJNJkHMWQhKPxsh4ALAnDJnveKDRktUxI9DxgtFwveVhGF8/9FB3PADA3ekJWHGh3QtxA7OGJMrqXvqnd39ha8+9MLY+b6F4/6bW55xCLgtBdE/noq/3W1eMB4CtPdd3PAoE0bcCwKy2sHE8PN9xAq8/23HgtqVODmkB6Ot13uy3OnHvB7ctdXvBFjrVfxaifnco6fSCNgIqxp97QfXeayNQdzy82W8p37+156J+6I0OgUEULfz252gQ6Ff9c1RqbVSq7U9PoPBrsJIvV6fw4uGtwOvPNeRCJAKVahuVmr+KG4s2lu5MYmXOxPq8NTQvRCIQFMcp28DGon2BTMo2huKFgQm8Dilal3seKy4CQymqFwYmEKTcypyJpTuTV8YXMnEsfT2p3QtCp/op28CTbHBnUvr+lm9bXam1B9rJBiYQpNjGoo1UwgicZ8XFhdyIWksGIhCm/g9zZs/56/MWFtJxbfVE6FL/l7Xbyms8CfFCv42e0KH+ypwZGjp+Ce1XG+qO13e7LaKq3ytxg7CxaPsmdL/ttoiqfq/E7Teh+33pEVHVV0ncsIS+e3sikheUCLz/eOSr/svVqcjN2FOfLxVuW+L9xyNlAo6Ku/0S95vpicgEgir0jK0Ulo4AUFN5SHczNmjiBqH43c0LIqVsAwuZuMrUAyGZd1Xu/Hl1qkPix3lroMQNQnf3asWFck2RzB+o+Q9nmXhH9YX872Op1fhu/N48wVcJQ/0zJNFDqh6y/flnXNX5feiaUEuaIiMyCXKYeXPMjAczb3e20RNPlFR2o1FSXxii3CGQSZADcHFcrJeQxfOz4062JM1YSY5BKEnmze4z4yvHrA33tAxBj0bU+u2kFcuFthJJK5YbRU9I5s3Lxgf2QjM3YnkCralU6eFvN3AALszciOV9S0HY3OYxp6Unc0R0/aeYDIfBmyemKGWIAndIUl2v4fKyJJkVRPfAmB3S7zY1ybwbg3jbNnEQZvg5/gd3xr1nGfe8ZAAAAABJRU5ErkJggg=="/>
-      <text x="116" y="238" font-size="17" font-weight="700" fill="#eef2f8">Perfect QR</text>
-      <text x="116" y="260" font-size="13.5" fill="#98a4b6">İnternetsiz QR ve barkod</text>
-      <text x="116" y="280" font-size="13.5" fill="#98a4b6">okuyucu, 11 dilde.</text></g>
+<text x="452" y="108" font-size="17" font-weight="700" fill="#eef2f8">SuperOS</text>
+<text x="452" y="130" font-size="13.5" fill="#98a4b6">Ders programı, sınavlar,</text>
+<text x="452" y="150" font-size="13.5" fill="#98a4b6">yemekhane, karne — tek ekranda.</text></g>
+<g><clipPath id="ic2"><rect x="40" y="222" width="44" height="44" rx="12"/></clipPath>
+<image x="40" y="222" width="44" height="44" clip-path="url(#ic2)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAD0ElEQVR42tVaTWgUSRT+Xk2vGZdO08kGorOGJAeJByHklGTxsIphh5D1EEKOezIXxaAEDx4WEQ8eJEQG3EuunnaDBwlBUdaDYgwIS45hWJwQdyTgT9NpccSeeh6yM4yZ7k51pibOvNt0zVS97/veq/e6aggK9pLZbtniIUk8QkRjxDiKuhgvSWBNMD1MWeK+yi9oV8c/yN/AdAv7bEzIEvg2JcS9wwcpFxtA3itOfwvHw4CkzERGGcCrreKsAF1CA5kEzx1pTczsfC6awfltR+nSq63ibCSARnU+CgQ1WswrGfHFUk4QALz+yD2yyA/qtz3qt08+tfe2kSMAgIvyTDM5DwDfGfL3sgL/eXKt2QCUVDDyrkyjDs5vej7l3voAgJ4fDHSaButeoyXBQ4YkHhHRBTm2Xb3/juaX3a+eTQ1bdC3drhWEJB4RAujTOenCqlflPADML7uYf+5qZYqIxgRAozrD5ubfTuj47GMHm56vDQQxjgqdjNx54WHD8UPH3YLEnRee5uKmkf3Zx86u35tfdrWqoA3AjUeO0vfcgsQfT93GUmDT8+nPf9RDQ6cKYj/Zr7Tzf71pDAXisl+yZ7kCVtYL9M0BRDGZGe9AZrwjdDxqy90XACvrBXqWKwSOzZy0MdFv8kS/yVPDVt1UqAnA9N1g9rtsAzM/2+W24dwJC122URcV9gxgYdWjsKJ1+ZT91edO0+CwUKpVhT0DCGNucsDERL9Z1bQNdic5fex77SoInex32QaunLbDt9tf22ElRaAKC6se7RuAMMYun7Ij+/5O0+CZk7ZWFYRO9oNCZ6dNDVn8U0+y6vmG4+9JBaGL/XtTh5Tn2JnklXPHbTGEDvYnB8xYr4yD3cnA2rDh+LHbbVEr+7slbpidO2EFJnTcRk/Uyv5uiRs3oeO+9Iha2VdJ3KiEPn7oQE0qiFrYj2rUVO36aHugCk/+LehTIKiPmRwwMdidrPmYJKxCh/VOVQCYkFVZpHLCvSauaoXusg1FcnhJMPOiyiKZ8Y4yK2eHLa0nbZUJbSWFck2RwBrlXZkGYUn17au0IOpgK+sFinUMyRill+/ZbjH4HZrMmJD90RR9oreNHAmeazoA/4c+AUCzqcCErEjQL4cPUk4AQG8bOSC+2CwACHy7dHdc3rtSZiLTDKEkwXOVd8ZV5Tq/VVzUeWKtOXiWUq2JschKnGpNjDWiEhI8t9P5QAXKSnjFaQadb4i7s4prVWUAwPb1a9GXF+r7D5Vo1j+b4novkROe0IqWd2V6+z4NffXKESZkmXlRMD381ErPoxwv2RdgP9D2yn4G3wAAAABJRU5ErkJggg=="/>
+<text x="112" y="238" font-size="17" font-weight="700" fill="#eef2f8">Perfect QR</text>
+<text x="112" y="260" font-size="13.5" fill="#98a4b6">İnternetsiz QR ve barkod</text>
+<text x="112" y="280" font-size="13.5" fill="#98a4b6">okuyucu, 11 dilde.</text></g>
+<g><clipPath id="ic3"><rect x="380" y="222" width="44" height="44" rx="12"/></clipPath>
+<rect x="380" y="222" width="44" height="44" rx="12" fill="#0B1220"/><g clip-path="url(#ic3)"><svg x="380" y="222" width="44" height="44" viewBox="0 0 108 108"><g transform="translate(3,0)"><path d="M32,72a6,6 0 1,0 12,0a6,6 0 1,0 -12,0M30,52c0,-2.2 1.8,-4 4,-4c11.6,0 22,10.4 22,22c0,2.2 -1.8,4 -4,4s-4,-1.8 -4,-4c0,-7.7 -6.3,-14 -14,-14c-2.2,0 -4,-1.8 -4,-4zM30,36c0,-2.2 1.8,-4 4,-4c20.4,0 38,17.6 38,38c0,2.2 -1.8,4 -4,4s-4,-1.8 -4,-4c0,-16.5 -13.5,-30 -30,-30c-2.2,0 -4,-1.8 -4,-4z" fill="#64B5F6"/></g></svg></g>
+<text x="452" y="238" font-size="17" font-weight="700" fill="#eef2f8">Perfect RSS</text>
+<text x="452" y="260" font-size="13.5" fill="#98a4b6">Android ve Google TV'de</text>
+<text x="452" y="280" font-size="13.5" fill="#98a4b6">sade haber akışı.</text></g>
+<g><clipPath id="ic4"><rect x="40" y="352" width="44" height="44" rx="12"/></clipPath>
+<image x="40" y="352" width="44" height="44" clip-path="url(#ic4)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAFDUlEQVR42u2Ya0xTZxiAn0NP6+nBchHpGBqGYBC8TvEO4jaMUMBM5uK8JLq4n7s490M3fyy6uCVuWbLFbJnJsmwuc9ncvMULZFvACU7QDTZpQOTSaCFQqS2Unta20P1oOFr9IxdRk35Jk57vPefL+7y373s/QT9pXpAneETxhI8IQAQgAhABiABEACIAj3KID2thn1cJe9ZJ8uMPcLfSOknGEJ8KgMthuU/22AH4vAparcjM4reYV7AM7eIM0gbuyK/+3Yy76iwnfz6Ez6uMGYQwFsdpn1dh2qo1vLB/HwD+2mY8N9vD3tEnTmNGdgYAf+7bR/nJI2MCMWoAn1chbe8nPF+ymr7T5TT/00XS4A1VPtFgCHs/OtfEjOwM6svKOfL+zlFDaLT6pD2jUX7e2ncIbliP7eNv6THX4Broxe4PkKAViVm4CGHyZIL2HvUbh7mOm+etLNhWSqwtFrO5Eo2oHf8yOhQ23re3IX32DcFbZlw6HQAGnw9ZSCOmuICY4gIG+xPpd7lUjyjBNi5/eJiSpUXMzSu4r2KNC4BOkgmu20pvxe9cqzyqKm7w+ULVITsBf20z/tpmxOwEgDAQJdjGuTgb2027RxVGUSO1/pTcfCZkZaL94Qh6vYyjsz8k7NVArwZ94rSwBPb096IE25CFNGQhLVReyy4DkDnjuRF7YcQeEFbkcbuxiW5rHTGz0pG/PsjtDz7Flaihw2ZRFRxS0hkQmGgwULK0iDdWb0IW0rC76gBIT50zPvvA3Vbyf39c/R9ct5XbjU0AeHPycVX9gXBeok3wA/DseQlHZz8z07IBsPQ5KVlaxOdn6zl18Qytjvqw9YcTUuJwk1ZYkYcyqEWTNBVvl5XkpB1MyMqkZ+N6pi4phILlGOJTcWniuNVQE/LEslLsPR1c96XgvFDDueuVbN+wi+2m3QAErptoiM0nLiGab6sOc6Ol+oEhhuWBgOUW/pxQyYuytQNavF1WhF+/w+WwEGxvYsGFUi5Fx4cS1e0IJfeAE70+pJA1ys5//55hj7uXtVkvhq3vtLsfXgjpJJkbLdWwtxqtVsQ/OUM954iSEUN8Kh02C/MHnEyavQTDgBOP507ITUnKYXmsgS/MV9BJMt3WOg60VJPw9EwA+nqa8fsDww6hqOGWTp0k4/cHmJKUw8pVBzHEp6LXy3g8Ch6PQr1SQbqhlHqlgoDXpn6bnjIptJG5e0OWk4zIcal8tPZL8havwe8PqOuPSxVqaf8tZFljKi6HRZ2/VnmUS3+9y7XKo4iSkYDXRoyrkcJkEwD2ng51fvozIetfNleN7z6gk2QUp4VW1zGmz30PUTKGybutdWHPxxtPAPDLpUOqV0TJyOvLd9JgrR1W0o75YW7jSz/R567idPmB+0DU5PfawmQBr42Vszfw8qIt7PjxVRSnZcQAo2opfV6FUxW7EGJKKC54U1Xu7tgfsvbQ/JCsyXl1TBqcUZ1GNaKWfmcntps1zMl4jZTMTUQFgzj7uwl4bQwG3OpPlIyY8rehEWV67BbcfV0Uzd+M3dlKW6d5xCfSMWtodJJMZtZmps/egmHAGSqN7ipionMBWB4b3heUdZ6lMNlEg7WWr8p2I2h0jw7gXpCnps5n4azcMFmr5QpNVysRJSMFK1+hMNmEmCJw6uIZjp3Y/+iS+EFuJLRaUa3z94LeW7EeC4DheuyJvdgai6Y+crUYAYgARAAiABGACEAEYBTjf5SkHj8j5jh3AAAAAElFTkSuQmCC"/>
+<text x="112" y="368" font-size="17" font-weight="700" fill="#eef2f8">Sesim</text>
+<text x="112" y="390" font-size="13.5" fill="#98a4b6">Yazdığını sese çevirir,</text>
+<text x="112" y="410" font-size="13.5" fill="#98a4b6">internet olmadan da çalışır.</text></g>
+<g><clipPath id="ic5"><rect x="380" y="352" width="44" height="44" rx="12"/></clipPath>
+<image x="380" y="352" width="44" height="44" clip-path="url(#ic5)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAThJREFUeNrs2b0NwjAQBuA5wRI0SElF2QCJpYyAFlgBLTAAEkugZwEsAcwABpaAIikgUUPx546bY4f/0Xp6tq4u5/O5k19t27ZhGIZhGIZhGIZhGIZhGIZhGIZhGIZhGMf02Pf9XkrpqqrqG2NsqeG83++z67pxvV7zvu/7lFKp07quZdd1I8YYWwhM07Re1/W6rusf3qVSSggh1HX9G1gI1HVdD8OQX1LKTyGE+gH/L7AQQgg557zrujzG+N2X448CCyGEYIyh73scx5Hruv7Q8fsFlkIYYZomjOOI+/1+/dKxP/wSWAppmsbxeODxePyW55+bH4L5FmCMoWkaaq2htfZfnv/yG/Dffn22baP3fq61zpjzP6G1Nlpr67wP899+ffbz320//4e2/v8GMAAM0Q9bN52XAAAAAABJRU5ErkJggg=="/>
+<text x="452" y="368" font-size="17" font-weight="700" fill="#eef2f8">Perfect Gemini</text>
+<text x="452" y="390" font-size="13.5" fill="#98a4b6">Gemini'yi tarayıcıda daha</text>
+<text x="452" y="410" font-size="13.5" fill="#98a4b6">kullanışlı yapan eklenti.</text></g>
+</g>
+<text x="40" y="510" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#5f6b7e">Dosyalar şu an herkese kapalı.</text>
+</svg>
