@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="580" viewBox="0 0 720 580" role="img" aria-label="Neler yaptım">
 <title>Neler yaptım</title>
-<defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b1fd6"/></linearGradient>
+<defs><linearGradient id="purp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b1fd6"/></linearGradient>
 <linearGradient id="ubg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0f16"/><stop offset="1" stop-color="#161d2a"/></linearGradient></defs>
 <rect width="720" height="580" fill="url(#ubg)"/>
 <text x="40" y="56" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" letter-spacing="1.8" fill="#6f7a8d">UYGULAMALAR</text>
@@ -11,51 +12,12 @@
 <text x="112" y="130" font-size="13.5" fill="#98a4b6">Bilgisayarda ve telefonda</text>
 <text x="112" y="150" font-size="13.5" fill="#98a4b6">çalışan yapay zekâ yardımcısı.</text></g>
 <g><clipPath id="ic1"><rect x="380" y="92" width="44" height="44" rx="12"/></clipPath>
-<g clip-path="url(#ic1)"><svg x="380" y="92" width="44" height="44" viewBox="0 0 128 128"><defs>
-    <radialGradient id="bgGlow" cx="50%" cy="50%" r="60%">
-      <stop offset="0%" stop-color="#1E1B4B" />
-      <stop offset="60%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#050811" />
-    </radialGradient>
-    <linearGradient id="prismGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#6366F1" />
-      <stop offset="100%" stop-color="#8B5CF6" />
-    </linearGradient>
-    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E2E8F0" />
-      <stop offset="50%" stop-color="#94A3B8" />
-      <stop offset="100%" stop-color="#38BDF8" />
-    </linearGradient>
-    <linearGradient id="facetDark" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.3" />
-    </linearGradient>
-  </defs>
-  <rect width="128" height="128" rx="28" fill="url(#bgGlow)" stroke="rgba(99, 102, 241, 0.5)" stroke-width="2.5" />
-  <g>
-    <path d="M 40 46 C 20 46, 18 82, 40 82 C 54 82, 64 64, 64 64 C 64 64, 54 46, 40 46 Z" fill="none" stroke="url(#chromeGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
-    <path d="M 88 46 C 108 46, 110 82, 88 82 C 74 82, 64 64, 64 64 C 64 64, 74 46, 88 46 Z" fill="none" stroke="url(#chromeGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
-  </g>
-  <g>
-    <polygon points="64,18 84,48 64,64 44,48" fill="url(#prismGrad)" stroke="#38BDF8" stroke-width="1.5" />
-    <polygon points="64,18 64,64 44,48" fill="url(#facetDark)" opacity="0.4" />
-    <polygon points="64,110 44,80 64,64 84,80" fill="url(#prismGrad)" stroke="#38BDF8" stroke-width="1.5" />
-    <polygon points="64,110 64,64 84,80" fill="url(#facetDark)" opacity="0.5" />
-    <polygon points="44,48 64,64 44,80 26,64" fill="#6366F1" stroke="#818CF8" stroke-width="1.5" />
-    <polygon points="26,64 44,48 64,64" fill="#38BDF8" opacity="0.6" />
-    <polygon points="84,48 102,64 84,80 64,64" fill="#4F46E5" stroke="#A78BFA" stroke-width="1.5" />
-    <polygon points="84,48 102,64 64,64" fill="#C084FC" opacity="0.5" />
-    <circle cx="64" cy="64" r="5" fill="#FFFFFF" />
-    <circle cx="64" cy="64" r="9" fill="#38BDF8" opacity="0.6" />
-    <line x1="64" y1="50" x2="64" y2="78" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.9" />
-    <line x1="50" y1="64" x2="78" y2="64" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.9" />
-  </g></svg></g>
+<rect x="380" y="92" width="44" height="44" rx="12" fill="url(#purp)"/><g stroke="#ffffff" stroke-linecap="round" fill="none"><line x1="402" y1="101" x2="402" y2="106" stroke-width="2"/></g><circle cx="402" cy="100" r="2.2" fill="#ffffff"/><rect x="390" y="106" width="24" height="20" rx="7" fill="#ffffff"/><circle cx="397" cy="115" r="2.6" fill="#6d28d9"/><circle cx="407" cy="115" r="2.6" fill="#6d28d9"/><rect x="397" y="120" width="10" height="2.4" rx="1.2" fill="#6d28d9"/>
 <text x="452" y="108" font-size="17" font-weight="700" fill="#eef2f8">SuperOS</text>
 <text x="452" y="130" font-size="13.5" fill="#98a4b6">Ders programı, sınavlar,</text>
 <text x="452" y="150" font-size="13.5" fill="#98a4b6">yemekhane, karne — tek ekranda.</text></g>
 <g><clipPath id="ic2"><rect x="40" y="222" width="44" height="44" rx="12"/></clipPath>
-<image x="40" y="222" width="44" height="44" clip-path="url(#ic2)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAD0ElEQVR42tVaTWgUSRT+Xk2vGZdO08kGorOGJAeJByHklGTxsIphh5D1EEKOezIXxaAEDx4WEQ8eJEQG3EuunnaDBwlBUdaDYgwIS45hWJwQdyTgT9NpccSeeh6yM4yZ7k51pibOvNt0zVS97/veq/e6aggK9pLZbtniIUk8QkRjxDiKuhgvSWBNMD1MWeK+yi9oV8c/yN/AdAv7bEzIEvg2JcS9wwcpFxtA3itOfwvHw4CkzERGGcCrreKsAF1CA5kEzx1pTczsfC6awfltR+nSq63ibCSARnU+CgQ1WswrGfHFUk4QALz+yD2yyA/qtz3qt08+tfe2kSMAgIvyTDM5DwDfGfL3sgL/eXKt2QCUVDDyrkyjDs5vej7l3voAgJ4fDHSaButeoyXBQ4YkHhHRBTm2Xb3/juaX3a+eTQ1bdC3drhWEJB4RAujTOenCqlflPADML7uYf+5qZYqIxgRAozrD5ubfTuj47GMHm56vDQQxjgqdjNx54WHD8UPH3YLEnRee5uKmkf3Zx86u35tfdrWqoA3AjUeO0vfcgsQfT93GUmDT8+nPf9RDQ6cKYj/Zr7Tzf71pDAXisl+yZ7kCVtYL9M0BRDGZGe9AZrwjdDxqy90XACvrBXqWKwSOzZy0MdFv8kS/yVPDVt1UqAnA9N1g9rtsAzM/2+W24dwJC122URcV9gxgYdWjsKJ1+ZT91edO0+CwUKpVhT0DCGNucsDERL9Z1bQNdic5fex77SoInex32QaunLbDt9tf22ElRaAKC6se7RuAMMYun7Ij+/5O0+CZk7ZWFYRO9oNCZ6dNDVn8U0+y6vmG4+9JBaGL/XtTh5Tn2JnklXPHbTGEDvYnB8xYr4yD3cnA2rDh+LHbbVEr+7slbpidO2EFJnTcRk/Uyv5uiRs3oeO+9Iha2VdJ3KiEPn7oQE0qiFrYj2rUVO36aHugCk/+LehTIKiPmRwwMdidrPmYJKxCh/VOVQCYkFVZpHLCvSauaoXusg1FcnhJMPOiyiKZ8Y4yK2eHLa0nbZUJbSWFck2RwBrlXZkGYUn17au0IOpgK+sFinUMyRill+/ZbjH4HZrMmJD90RR9oreNHAmeazoA/4c+AUCzqcCErEjQL4cPUk4AQG8bOSC+2CwACHy7dHdc3rtSZiLTDKEkwXOVd8ZV5Tq/VVzUeWKtOXiWUq2JschKnGpNjDWiEhI8t9P5QAXKSnjFaQadb4i7s4prVWUAwPb1a9GXF+r7D5Vo1j+b4novkROe0IqWd2V6+z4NffXKESZkmXlRMD381ErPoxwv2RdgP9D2yn4G3wAAAABJRU5ErkJggg=="/>
+<rect x="40" y="222" width="44" height="44" rx="12" fill="url(#purp)"/><g fill="#ffffff"><rect x="49" y="231" width="10" height="10" rx="2"/><rect x="52" y="234" width="4" height="4" fill="#6d28d9"/><rect x="65" y="231" width="10" height="10" rx="2"/><rect x="68" y="234" width="4" height="4" fill="#6d28d9"/><rect x="49" y="247" width="10" height="10" rx="2"/><rect x="52" y="250" width="4" height="4" fill="#6d28d9"/><rect x="65" y="247" width="4" height="4" rx="1"/><rect x="71" y="247" width="4" height="4" rx="1"/><rect x="65" y="253" width="4" height="4" rx="1"/><rect x="71" y="253" width="4" height="4" rx="1"/></g>
 <text x="112" y="238" font-size="17" font-weight="700" fill="#eef2f8">Perfect QR</text>
 <text x="112" y="260" font-size="13.5" fill="#98a4b6">İnternetsiz QR ve barkod</text>
 <text x="112" y="280" font-size="13.5" fill="#98a4b6">okuyucu, 11 dilde.</text></g>
