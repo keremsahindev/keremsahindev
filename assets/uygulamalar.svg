@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="580" viewBox="0 0 720 580" role="img" aria-label="Neler yaptım: uygulama ızgarası">
+  <title>Neler yaptım</title>
+  <defs>
+    <linearGradient id="ubg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0f16"/>
+      <stop offset="1" stop-color="#161d2a"/>
+    </linearGradient>
+    <linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+    <linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+    <linearGradient id="t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#047857"/></linearGradient>
+    <linearGradient id="t4" x1="0" y="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+    <linearGradient id="t5" x1="0" y="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#9d174d"/></linearGradient>
+    <linearGradient id="t6" x1="0" y="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+  </defs>
+  <rect width="720" height="580" fill="url(#ubg)"/>
+  <text x="40" y="56" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" letter-spacing="1.8" fill="#6f7a8d">UYGULAMALAR</text>
+
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif">
+    <rect x="40" y="92" width="58" height="58" rx="15" fill="url(#t1)"/>
+    <text x="69" y="129" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">M</text>
+    <text x="116" y="112" font-size="17" font-weight="700" fill="#eef2f8">Martı AI</text>
+    <text x="116" y="138" font-size="14" fill="#98a4b6">Bilgisayarda ve telefonda</text>
+    <text x="116" y="160" font-size="14" fill="#98a4b6">çalışan yapay zekâ yardımcısı.</text>
+
+    <rect x="380" y="92" width="58" height="58" rx="15" fill="url(#t2)"/>
+    <text x="409" y="129" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">S</text>
+    <text x="456" y="112" font-size="17" font-weight="700" fill="#eef2f8">SuperOS</text>
+    <text x="456" y="138" font-size="14" fill="#98a4b6">Ders programı, sınavlar,</text>
+    <text x="456" y="160" font-size="14" fill="#98a4b6">yemekhane, karne — tek ekranda.</text>
+
+    <rect x="40" y="222" width="58" height="58" rx="15" fill="url(#t3)"/>
+    <text x="69" y="259" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Q</text>
+    <text x="116" y="242" font-size="17" font-weight="700" fill="#eef2f8">Perfect QR</text>
+    <text x="116" y="268" font-size="14" fill="#98a4b6">İnternetsiz QR ve barkod</text>
+    <text x="116" y="290" font-size="14" fill="#98a4b6">okuyucu, 11 dilde.</text>
+
+    <rect x="380" y="222" width="58" height="58" rx="15" fill="url(#t4)"/>
+    <text x="409" y="259" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">R</text>
+    <text x="456" y="242" font-size="17" font-weight="700" fill="#eef2f8">Perfect RSS</text>
+    <text x="456" y="268" font-size="14" fill="#98a4b6">Android ve Google TV'de</text>
+    <text x="456" y="290" font-size="14" fill="#98a4b6">sade haber akışı.</text>
+
+    <rect x="40" y="352" width="58" height="58" rx="15" fill="url(#t5)"/>
+    <text x="69" y="389" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">S</text>
+    <text x="116" y="372" font-size="17" font-weight="700" fill="#eef2f8">Sesim</text>
+    <text x="116" y="398" font-size="14" fill="#98a4b6">Yazdığını sese çevirir,</text>
+    <text x="116" y="420" font-size="14" fill="#98a4b6">internet olmadan da çalışır.</text>
+
+    <rect x="380" y="352" width="58" height="58" rx="15" fill="url(#t6)"/>
+    <text x="409" y="389" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">G</text>
+    <text x="456" y="372" font-size="17" font-weight="700" fill="#eef2f8">Perfect Gemini</text>
+    <text x="456" y="398" font-size="14" fill="#98a4b6">Gemini'yi tarayıcıda daha</text>
+    <text x="456" y="420" font-size="14" fill="#98a4b6">kullanışlı yapan eklenti.</text>
+  </g>
+
+  <text x="40" y="510" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#5f6b7e">Dosyalar şu an herkese kapalı. Ekran görüntüsü isteyene açarım.</text>
+</svg>
