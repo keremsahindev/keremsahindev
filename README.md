@@ -1,52 +1,32 @@
 ![keremOS 1.0](assets/keremos.svg)
 
-### Kerem Şahin
+### Merhaba, ben Kerem
 
-<sub>vibe coder · yerel-öncelikli · Sinop</sub>
+Yazılımı çoğunlukla yapay zekâyla konuşa konuşa yazıyorum. Fikir ve kararlar benden, tekrar eden işler ondan; ortaya çıkan şeyin başında da sonunda da ben duruyorum.
 
-Yapay zekâyı sadece para kazanmak için değil, **kendi hayatımı** kolaylaştırmak için kullanıyorum — ders programımı, okuma listemi, sesli mesajlarımı, TV'deki RSS akışımı. Kodun büyük kısmını niyet + sohbet + test döngüsüyle yazıyorum; mimariye, sınırlara ve kararlara ben sahip çıkıyorum.
+Yapay zekâyı para kazanmaktan önce kendi hayatım için kullanıyorum. Günlük programımı, okuma listemi, sesli mesajlarımı, televizyondaki haber akışımı tek tek küçük uygulamalara çevirdim. Bir iş bana her hafta zaman kaybettiriyorsa, birkaç gün içinde onu yapan bir şey çıkıyor.
 
-Bu profil bir CV değil, çalışma masam.
+### Şu an
 
-```
- önyükleme ───────────────────────────────────────────────────
- [ OK ] kişisel veri katmanı ............ yerel, önce cihazda
- [ OK ] bulut senkronizasyonu ........... opsiyonel modül
- [ OK ] izin katmanı .................... her eylemden önce onay
- [ OK ] yapay zekâ ...................... ikinci beyin, karar bende
- [ OK ] güncelleme kanalı ............... merak
-```
+- **Martı AI** ile uğraşıyorum: bilgisayarda ve telefonda aynı şekilde çalışan, bilgilerimi cihazda tutan bir yapay zekâ yardımcısı.
+- Sırada **Sinop'um** var: çok sevdiğim Sinop için bir uygulama.
 
-```
- sistem durumu ───────────────────────────────────────────────
- [+] şu an    Martı AI — tek çekirdek, iki platform
- [>] sırada   Sinop'um — memleketim için bir uygulama
- [~] mod      niyet → iskelet → test → geri al, tekrar
-```
+### Neler yaptım
 
-### Çalışan süreçler
+| | |
+|:--|:--|
+| **Martı AI** | Bilgisayarda ve telefonda çalışan yapay zekâ yardımcısı. Bilgilerin cihazda kalır, her adımda senden izin ister. |
+| **SuperOS** | Ders programı, sınavlar, yemekhane, karne gibi gündelik işleri tek ekranda toplayan kişisel düzen. |
+| **Perfect QR** | İnternetsiz çalışan QR ve barkod okuyucu. Okuttukların hiçbir yere gitmez, 11 dilde. |
+| **Perfect RSS** | Android ve Google TV'de haberleri sade bir listede okumak için. |
+| **Sesim** | Yazdığını sese çeviren uygulama; internet olmadan da çalışır. |
+| **Perfect Gemini** | Gemini'yi tarayıcıda daha kullanışlı yapan küçük bir eklenti. |
 
-Kendi ihtiyacım için yazdığım, sonra düzgün bir ürüne dönüşen parçalar:
+<sub>Bu projelerin dosyaları şu an herkese kapalı. Ekran görüntüsü isteyene ya da denemek isteyene açarım.</sub>
 
-| Süreç | Ne yapıyor | Yığın |
-|:--|:--|:--|
-| **martiai** | Yerel-öncelikli yapay zekâ çalışma alanı: ajan, hafıza, izin katmanı, çoklu sağlayıcı. Aynı çekirdek Windows ve Android'de. | Rust · SQLite · Tauri |
-| **superos** | Liseliler için kişisel işletim sistemi: ders programı, sınav takvimi, yemekhane menüsü, odak takibi, karne. | HTML/JS · Electron · Android |
-| **perfect-qr** | Tamamen cihazda çalışan QR & barkod tarayıcı. Geçmiş buluta gitmez, 11 dil. | React Native · Expo |
-| **perfect-rss** | Android ve Google TV için sade bir RSS okuyucu. | Kotlin |
-| **sesim** | Konuşmadan konuşmak için: metni sese çeviren, yerel motorla çevrimdışı da çalışan TTS uygulaması. | Kotlin · Compose |
-| **perfect-gemini** | Gemini'yi Firefox/Chrome'da daha havalı ve işlevsel yapan eklenti. | JavaScript |
+### Nasıl çalışıyorum
 
-<sub>Bu süreçlerin depoları şu an özel. Ekran görüntüsü veya demo isteyene açarım.</sub>
-
-```
- /etc/prensipler ─────────────────────────────────────────────
- $ yerel önce      veri cihazda durur, bulut bir seçenek
- $ izin            bir ajan bir şey yapacaksa önce sorar
- $ sadelik         gereksiz gradyan yok, gereksiz bağımlılık yok
- $ ortaklık        tekrar eden işi AI yapar, kararı ben veririm
-```
-
-```
- kişisel çalışma masası · sinop · 2026 ─────────────── hazır ▸
-```
+- **Önce kendim için yapıyorum.** Bir şey benim işime yaramıyorsa, başkasının işine de yaramaz.
+- **Bilgilerim bende kalsın.** Bulut bir kolaylık, zorunluluk değil.
+- **Sade tutuyorum.** Fazladan süs, fazladan ekran, fazladan bağımlılık yok.
+- **Karar bende.** Yapay zekâ hızlı yazıyor; doğru olup olmadığını birlikte deneyerek buluyoruz.
