@@ -14,9 +14,6 @@
       <stop offset="0" stop-color="#ffe45c"/>
       <stop offset="1" stop-color="#f2bd00"/>
     </linearGradient>
-    <clipPath id="fclip">
-      <rect x="349" y="118" width="44" height="132"/>
-    </clipPath>
   </defs>
 
   <rect width="720" height="380" fill="url(#pbg)"/>
@@ -27,7 +24,6 @@
 
   <text x="360" y="216" text-anchor="middle" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="100" font-weight="800" letter-spacing="-4" fill="#08070f">perfect</text>
   <path d="M392 70 L330 198 L369 198 L342 292 L413 166 L374 166 Z" fill="url(#pbolt)"/>
-  <text x="360" y="216" text-anchor="middle" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="100" font-weight="800" letter-spacing="-4" fill="#08070f" clip-path="url(#fclip)">perfect</text>
 
   <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" letter-spacing="0.7" fill="#bcb3ff" text-anchor="middle">
     <text x="360" y="324">Martı AI · SuperOS · Sesim · Sinop'um</text>
