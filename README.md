@@ -1,8 +1,4 @@
-```
- keremOS 1.0 ─────────────────────────────────  kerem@sinop
- ─────────────────────────────────────────────────────────────
- dosya    düzen    görünüm    süreçler    yardım    ▁▂▃▅▇ 23:41
-```
+![keremOS 1.0](assets/keremos.svg)
 
 ### Kerem Şahin
 
