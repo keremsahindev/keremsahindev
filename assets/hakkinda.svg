@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-label="Hakkımda">
+  <title>Hakkımda</title>
+  <rect width="720" height="440" fill="#f7f2e8"/>
+  <path d="M56 36V404" stroke="#e6dbc5" stroke-width="1.5"/>
+
+  <text x="84" y="104" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="30" font-weight="700" fill="#2b2620">Merhaba, ben Kerem.</text>
+
+  <g font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="18" fill="#4a4238">
+    <text x="84" y="154">Yazılımı çoğunlukla yapay zekâyla konuşa konuşa</text>
+    <text x="84" y="182">yazıyorum. Fikir ve kararlar benden, tekrar eden</text>
+    <text x="84" y="210">işler ondan; ortaya çıkan şeyin başında da</text>
+    <text x="84" y="238">sonunda da ben duruyorum.</text>
+    <text x="84" y="284">Yapay zekâyı para kazanmaktan önce kendi</text>
+    <text x="84" y="312">hayatım için kullanıyorum. Günlük programımı,</text>
+    <text x="84" y="340">okuma listemi, sesli mesajlarımı küçük</text>
+    <text x="84" y="368">uygulamalara çevirdim.</text>
+  </g>
+
+  <text x="84" y="406" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="14" font-style="italic" fill="#8a7f6d">Bir iş her hafta zaman kaybettiriyorsa, birkaç günde o işi yapan bir şey çıkar.</text>
+</svg>
