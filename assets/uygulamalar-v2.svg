@@ -8,9 +8,9 @@
     <linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
     <linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
     <linearGradient id="t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#047857"/></linearGradient>
-    <linearGradient id="t4" x1="0" y="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#b45309"/></linearGradient>
-    <linearGradient id="t5" x1="0" y="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#9d174d"/></linearGradient>
-    <linearGradient id="t6" x1="0" y="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+    <linearGradient id="t4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+    <linearGradient id="t5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#9d174d"/></linearGradient>
+    <linearGradient id="t6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
   </defs>
   <rect width="720" height="580" fill="url(#ubg)"/>
   <text x="40" y="56" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" letter-spacing="1.8" fill="#6f7a8d">UYGULAMALAR</text>
@@ -53,5 +53,5 @@
     <text x="456" y="420" font-size="14" fill="#98a4b6">kullanışlı yapan eklenti.</text>
   </g>
 
-  <text x="40" y="510" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#5f6b7e">Dosyalar şu an herkese kapalı. Ekran görüntüsü isteyene açarım.</text>
+  <text x="40" y="510" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#5f6b7e">Dosyalar şu an herkese kapalı.</text>
 </svg>

@@ -4,6 +4,6 @@
 
 <p align="center"><img src="assets/bildirim.svg" alt="Şu an: Martı AI ve sırada Sinop'um"></p>
 
-<p align="center"><img src="assets/uygulamalar.svg" alt="Neler yaptım: Martı AI, SuperOS, Perfect QR, Perfect RSS, Sesim, Perfect Gemini"></p>
+<p align="center"><img src="assets/uygulamalar-v2.svg" alt="Neler yaptım: Martı AI, SuperOS, Perfect QR, Perfect RSS, Sesim, Perfect Gemini"></p>
 
 <p align="center"><img src="assets/ayarlar.svg" alt="Nasıl çalışıyorum"></p>
