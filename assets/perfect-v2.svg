@@ -6,9 +6,9 @@
       <stop offset="0.55" stop-color="#241a86"/>
       <stop offset="1" stop-color="#3820cf"/>
     </linearGradient>
-    <radialGradient id="pglow" cx="0.5" cy="0.5" r="0.45">
-      <stop offset="0" stop-color="#9a89ff" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#9a89ff" stop-opacity="0"/>
+    <radialGradient id="pglow" cx="0.5" cy="0.52" r="0.46">
+      <stop offset="0" stop-color="#a494ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a494ff" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="pbolt" x1="0" y1="0" x2="0.4" y2="1">
       <stop offset="0" stop-color="#ffe45c"/>
@@ -23,9 +23,9 @@
   <rect x="48" y="78" width="74" height="2" rx="1" fill="#ffd21f"/>
 
   <text x="360" y="216" text-anchor="middle" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="100" font-weight="800" letter-spacing="-4" fill="#08070f">perfect</text>
-  <path d="M400 76 L324 200 L374 200 L342 292 L430 164 L380 164 Z" fill="url(#pbolt)"/>
+  <path d="M392 70 L330 198 L369 198 L342 292 L413 166 L374 166 Z" fill="url(#pbolt)"/>
 
-  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" letter-spacing="0.7" fill="#b7aeff" text-anchor="middle">
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" letter-spacing="0.7" fill="#bcb3ff" text-anchor="middle">
     <text x="360" y="324">Martı AI · SuperOS · Sesim · Sinop'um</text>
     <text x="360" y="348">Perfect QR · Perfect RSS · Perfect Gemini</text>
   </g>
