@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-label="Şu an">
+  <title>Şu an</title>
+  <rect width="720" height="300" fill="#fbf0d0"/>
+  <rect x="24" y="24" width="672" height="252" rx="16" fill="none" stroke="#e0c98a" stroke-width="1.5" stroke-dasharray="7 7"/>
+
+  <text x="52" y="74" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="700" fill="#4a3a12">şu an</text>
+
+  <circle cx="62" cy="122" r="5" fill="#2f8f5b"/>
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#3f3216">
+    <text x="86" y="128"><tspan font-weight="700" fill="#2b2210">Martı AI</tspan> ile uğraşıyorum —</text>
+    <text x="86" y="156">bilgisayarda ve telefonda çalışan, bilgilerimi</text>
+    <text x="86" y="184">cihazda tutan bir yapay zekâ yardımcısı.</text>
+  </g>
+
+  <circle cx="62" cy="226" r="5" fill="#c98a1a"/>
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#3f3216">
+    <text x="86" y="232"><tspan font-weight="700" fill="#2b2210">Sinop'um</tspan> sırada — çok sevdiğim Sinop</text>
+    <text x="86" y="260">için bir uygulama.</text>
+  </g>
+</svg>
