@@ -1,6 +1,7 @@
 ```
- keremOS 1.0 ──────────────────────────────────  kerem@sinop
- ══════════════════════════════════════════════════════════════
+ keremOS 1.0 ─────────────────────────────────  kerem@sinop
+ ─────────────────────────────────────────────────────────────
+ dosya    düzen    görünüm    süreçler    yardım    ▁▂▃▅▇ 23:41
 ```
 
 ### Kerem Şahin
@@ -51,5 +52,5 @@ Kendi ihtiyacım için yazdığım, sonra düzgün bir ürüne dönüşen parça
 ```
 
 ```
- kişisel çalışma masası · sinop · 2026 ───────────────────────
+ kişisel çalışma masası · sinop · 2026 ─────────────── hazır ▸
 ```
