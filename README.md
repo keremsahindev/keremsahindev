@@ -1,4 +1,4 @@
-![keremOS 1.0](assets/keremos.svg)
+![keremOS 1.0](assets/masaustu.svg)
 
 ### Merhaba, ben Kerem
 
