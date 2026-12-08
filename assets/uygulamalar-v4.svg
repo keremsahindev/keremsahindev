@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="580" viewBox="0 0 720 580" role="img" aria-label="Neler yaptım">
 <title>Neler yaptım</title>
-<defs><linearGradient id="ubg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0f16"/><stop offset="1" stop-color="#161d2a"/></linearGradient></defs>
+<defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b1fd6"/></linearGradient>
+<linearGradient id="ubg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0f16"/><stop offset="1" stop-color="#161d2a"/></linearGradient></defs>
 <rect width="720" height="580" fill="url(#ubg)"/>
 <text x="40" y="56" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" letter-spacing="1.8" fill="#6f7a8d">UYGULAMALAR</text>
 <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif">
@@ -69,7 +70,7 @@
 <text x="112" y="390" font-size="13.5" fill="#98a4b6">Yazdığını sese çevirir,</text>
 <text x="112" y="410" font-size="13.5" fill="#98a4b6">internet olmadan da çalışır.</text></g>
 <g><clipPath id="ic5"><rect x="380" y="352" width="44" height="44" rx="12"/></clipPath>
-<image x="380" y="352" width="44" height="44" clip-path="url(#ic5)" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAThJREFUeNrs2b0NwjAQBuA5wRI0SElF2QCJpYyAFlgBLTAAEkugZwEsAcwABpaAIikgUUPx546bY4f/0Xp6tq4u5/O5k19t27ZhGIZhGIZhGIZhGIZhGIZhGIZhGIZhGMf02Pf9XkrpqqrqG2NsqeG83++z67pxvV7zvu/7lFKp07quZdd1I8YYWwhM07Re1/W6rusf3qVSSggh1HX9G1gI1HVdD8OQX1LKTyGE+gH/L7AQQgg557zrujzG+N2X448CCyGEYIyh73scx5Hruv7Q8fsFlkIYYZomjOOI+/1+/dKxP/wSWAppmsbxeODxePyW55+bH4L5FmCMoWkaaq2htfZfnv/yG/Dffn22baP3fq61zpjzP6G1Nlpr67wP899+ffbz320//4e2/v8GMAAM0Q9bN52XAAAAAABJRU5ErkJggg=="/>
+<rect x="380" y="352" width="44" height="44" rx="12" fill="#1b1550"/><rect x="380" y="352" width="44" height="44" rx="12" fill="url(#gg)"/><text x="402" y="383" text-anchor="middle" font-size="26" font-weight="800" fill="#ffffff">G</text>
 <text x="452" y="368" font-size="17" font-weight="700" fill="#eef2f8">Perfect Gemini</text>
 <text x="452" y="390" font-size="13.5" fill="#98a4b6">Gemini'yi tarayıcıda daha</text>
 <text x="452" y="410" font-size="13.5" fill="#98a4b6">kullanışlı yapan eklenti.</text></g>
