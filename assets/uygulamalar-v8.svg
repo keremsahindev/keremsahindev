@@ -8,7 +8,7 @@
 <text x='40' y='56' font-family='ui-sans-serif, -apple-system, Segoe UI, sans-serif' font-size='12' letter-spacing='1.8' fill='#6f7a8d'>UYGULAMALAR</text>
 <g font-family='ui-sans-serif, -apple-system, Segoe UI, sans-serif'>
 <g><clipPath id='i40-92'><rect x='40' y='92' width='44' height='44' rx='12'/></clipPath>
-<image x='40' y='92' width='44' height='44' clip-path='url(#i40-92)' preserveAspectRatio='xMidYMid slice' href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAOVBMVEX9/f3m5ubg39/W1tbHx8fAv8C3t7eqqqqYmJeIiIh5eXlkZGRZWVhHR0dAQD84OTgjIyMWFhYBAQHL7W4sAAAAmElEQVR42u2T3Q7CIAyFwdYy/izw/g9rHTpnsmQ18cakX8IFlNP2NOCcYRg/wHtAIoKjiL/I2h9da+vjCYd9BBM/Ir2V5SMVxMKbpmzJiGVbU0A4ropiXRV9FgHZ1XDiBKYkS5HQR0WF+bwq2hJFphtXfNkf7RZVCmxvScZvBAWdh9PbieekOIGqnyBeERC9/omQfRPD+F/uo/gIWhoTYjEAAAAASUVORK5CYII='/>
+<image x='40' y='92' width='44' height='44' clip-path='url(#i40-92)' preserveAspectRatio='xMidYMid slice' href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAOVBMVEX9/f3m5ubg39/W1tbHx8fAv8C3t7eqqqqYmJeIiIh5eXlkZGRZWVhHR0dAQD84OTgjIyMWFhYBAQHL7W4sAAAAmElEQVR42u2T3Q7CIAyFwdYy/izw/g9rHTpnsmQ18cakX8IFlNP2NOCcYRg/wHtAIoKjiL/I2h9da+vjCYd9BBM/Ir2V5SMVxMKbpmzJiGVbU0A4bopiXRV9FgHZ1XDiBKYkS5HQR0WF+bwq2hJFphtXfNkf7RZVCmxvScZvBAWdh9PbieekOIGqnyBeERC9/omQfRPD+F/uo/gIWhoTYjEAAAAASUVORK5CYII='/>
 <text x='112' y='108' font-size='17' font-weight='700' fill='#eef2f8'>Martı AI</text>
 <text x='112' y='130' font-size='13.5' fill='#98a4b6'>Bilgisayarda ve telefonda</text>
 <text x='112' y='150' font-size='13.5' fill='#98a4b6'>çalışan yapay zekâ yardımcısı.</text>
