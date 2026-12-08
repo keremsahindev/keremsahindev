@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470" role="img" aria-label="Nasıl çalışıyorum: ayarlar panosu">
+  <title>Nasıl çalışıyorum</title>
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1218"/>
+      <stop offset="1" stop-color="#171d27"/>
+    </linearGradient>
+    <linearGradient id="on" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="470" fill="url(#abg)"/>
+  <text x="40" y="56" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12" letter-spacing="1.8" fill="#6f7a8d">AYARLAR</text>
+
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif">
+    <text x="40" y="128" font-size="17" font-weight="700" fill="#eef2f8">Kendi işime yarasın.</text>
+    <text x="40" y="154" font-size="14" fill="#98a4b6">Önce kendim kullanıyorum; işime yarıyorsa devam ediyorum.</text>
+    <rect x="596" y="112" width="52" height="28" rx="14" fill="url(#on)"/>
+    <circle cx="634" cy="126" r="11" fill="#ffffff"/>
+    <path d="M40 172H648" stroke="#242b38"/>
+
+    <text x="40" y="222" font-size="17" font-weight="700" fill="#eef2f8">Bilgilerim bende kalsın.</text>
+    <text x="40" y="248" font-size="14" fill="#98a4b6">Bulut bir kolaylık, zorunluluk değil.</text>
+    <rect x="596" y="206" width="52" height="28" rx="14" fill="url(#on)"/>
+    <circle cx="634" cy="220" r="11" fill="#ffffff"/>
+    <path d="M40 266H648" stroke="#242b38"/>
+
+    <text x="40" y="316" font-size="17" font-weight="700" fill="#eef2f8">Test etmeden bitmiş demem.</text>
+    <text x="40" y="342" font-size="14" fill="#98a4b6">Çalıştığını görmeden “oldu” demiyorum.</text>
+    <rect x="596" y="300" width="52" height="28" rx="14" fill="url(#on)"/>
+    <circle cx="634" cy="314" r="11" fill="#ffffff"/>
+    <path d="M40 360H648" stroke="#242b38"/>
+
+    <text x="40" y="410" font-size="17" font-weight="700" fill="#eef2f8">Karar bende.</text>
+    <text x="40" y="436" font-size="14" fill="#98a4b6">Yapay zekâ hızlı yazıyor; doğru olup olmadığını deneyerek buluyoruz.</text>
+    <rect x="596" y="394" width="52" height="28" rx="14" fill="url(#on)"/>
+    <circle cx="634" cy="408" r="11" fill="#ffffff"/>
+  </g>
+</svg>
