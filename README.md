@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/kapak.svg" alt="Kerem Şahin — yapay zekâyla, kendi hayatım için"></p>
+<p align="center"><img src="assets/karsilama.svg" alt="Kerem Şahin — yapay zekâyla, kendi hayatım için"></p>
 
-<p align="center"><img src="assets/sohbet.svg" alt="Hakkımda"></p>
+<p align="center"><img src="assets/konusma.svg" alt="Hakkımda"></p>
 
 <p align="center"><img src="assets/bildirim.svg" alt="Şu an: Martı AI ve sırada Sinop'um"></p>
 
