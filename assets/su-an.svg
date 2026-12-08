@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Şu an">
+  <title>Şu an</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0d13"/>
+      <stop offset="1" stop-color="#121826"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#171d29"/>
+      <stop offset="1" stop-color="#0f141d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g stroke="#6c8cff" stroke-width="1" opacity="0.06">
+    <path d="M60 0V300M180 0V300M300 0V300M420 0V300M540 0V300M660 0V300M780 0V300M900 0V300M1020 0V300M1140 0V300"/>
+  </g>
+
+  <rect x="32" y="24" width="1136" height="252" rx="16" fill="#0e1117" stroke="#252b38"/>
+  <rect x="32" y="24" width="1136" height="44" rx="16" fill="url(#bar)"/>
+  <rect x="32" y="48" width="1136" height="20" fill="url(#bar)"/>
+  <path d="M32 68H1168" stroke="#232a38"/>
+  <circle cx="64" cy="46" r="5.5" fill="#b16cff"/>
+  <circle cx="86" cy="46" r="5.5" fill="#6c8cff"/>
+  <circle cx="108" cy="46" r="5.5" fill="#22d3ee"/>
+  <text x="136" y="51" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#93a0b4">şu an</text>
+
+  <circle cx="74" cy="118" r="5" fill="#7dd3a0"/>
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#c3ccda">
+    <text x="98" y="124"><tspan font-weight="700" fill="#f7f9fc">Martı AI</tspan> ile uğraşıyorum — bilgisayarda ve telefonda aynı şekilde çalışan,</text>
+    <text x="98" y="154">bilgilerimi cihazda tutan bir yapay zekâ yardımcısı.</text>
+  </g>
+
+  <circle cx="74" cy="204" r="5" fill="#f0b429"/>
+  <g font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#c3ccda">
+    <text x="98" y="210"><tspan font-weight="700" fill="#f7f9fc">Sinop'um</tspan> sırada — çok sevdiğim Sinop için bir uygulama.</text>
+  </g>
+</svg>
