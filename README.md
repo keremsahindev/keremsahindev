@@ -1,9 +1,9 @@
-![keremOS 1.0](assets/masaustu.svg)
+<p align="center"><img src="assets/kapak.svg" alt="Kerem Şahin — yapay zekâyla, kendi hayatım için"></p>
 
-![Hakkımda](assets/hakkimda.svg)
+<p align="center"><img src="assets/hakkinda.svg" alt="Hakkımda"></p>
 
-![Şu an](assets/su-an.svg)
+<p align="center"><img src="assets/simdi.svg" alt="Şu an: Martı AI ve sırada Sinop'um"></p>
 
-![Neler yaptım](assets/projeler.svg)
+<p align="center"><img src="assets/isler.svg" alt="Neler yaptım: Martı AI, SuperOS, Perfect QR, Perfect RSS, Sesim, Perfect Gemini"></p>
 
-![Nasıl çalışıyorum](assets/prensipler.svg)
+<p align="center"><img src="assets/ilkeler.svg" alt="Nasıl çalışıyorum"></p>
